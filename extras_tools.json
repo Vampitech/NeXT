@@ -2,63 +2,7 @@
   "_k": "vt-extras-2025",
   "tools": [
     {
-      "name": "Warmboot Fix SysMMC 22.0.0 - emuMMC 21.x.x ",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/updater/extras/fix_warmboot22.zip",
-      "reboot_required": true,
-      "dest": "/",
-      "confirm_message": "This will apply a FIX for avoid the 'Failed to match warmboot with fuses! warning an make sleep work with SysMMC 22.0.0 and EmuMMC on Lower FW\n\nEsto aplicará un parche para evitar el aviso 'Failed to match warmboot with fuses' y hacer funcionar el modo reposo en SysNAND 22.0.0 y EmuNAND en FW bajos\n\n¿Continue/Continuar?"
-    },
-    {
-      "name": "Tinfoil (Only 22.1.0)",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/toolkit/assets/tfix2210.zip",
-      "reboot_required": true,
-      "dest": "/",
-      "confirm_message": "This will modify Atmosphere to make Tinfoil Work on 22.1.0 and Atmosphere 1.11.1.\nAny issue before the install is under your responsability\n\nEsto es una versión de Tinfoil que modifica Atmosphere.\nCualquier Problema que ocurra luego de la instalación será bajo su responsabilidad\n\n¿Continue/Continuar?"
-    },    
-    {
-      "name": "Tinfoil (Only 22.0.0)",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/toolkit/assets/tfix2200.zip",
-      "reboot_required": true,
-      "dest": "/",
-      "confirm_message": "This will modify Atmosphere to make Tinfoil Work on 22.0.0 and Atmosphere 1.11.0.\nAny issue before the install is under your responsability\n\nEsto es una versión de Tinfoil que modifica Atmosphere.\nCualquier Problema que ocurra luego de la instalación será bajo su responsabilidad\n\n¿Continue/Continuar?"
-    },
-    {
-      "name": "Tinfoil (Only 21.2.0)",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/toolkit/assets/tfix2100.zip",
-      "reboot_required": true,
-      "dest": "/",
-      "confirm_message": "This will modify Atmosphere to make Tinfoil Work on 21.2.0 and Atmosphere 1.10.2.\nAny issue before the install is under your responsability\n\nEsto es una versión de Tinfoil que modifica Atmosphere.\nCualquier Problema que ocurra luego de la instalación será bajo su responsabilidad\n\n¿Continue/Continuar?"
-    },
-    {
-      "name": "PPSSPP (21.0.0+)",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/updater/extras/PPSSPP_install.nro",
-      "reboot_required": false,
-      "dest": "/switch/PPSSPP_install.nro",
-      "confirm_message": "This will download an PPSSPP Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de PPSSPP, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
-    },
-    {
-      "name": "DuckStation (21.0.0+)",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/updater/extras/Duckstation_install.nro",
-      "reboot_required": false,
-      "dest": "/switch/Duckstation_install.nro",
-      "confirm_message": "This will download an Duckstation Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de Duckstation, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
-    },
-    {
-      "name": "Retroarch (21.0.0+)",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/toolkit/assets/RetroArch.zip",
-      "reboot_required": false,
-      "dest": "/",
-      "confirm_message": "This will download an Retroarch Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de Retroarch, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
-    },
-    {
-      "name": "Chiaki (21.0.0+)",
+      "name": "APP: Chiaki (21.0.0+)",
       "type": "direct",
       "url": "https://vampitech.net/switch/updater/extras/chiaki-install.nro",
       "reboot_required": false,
@@ -66,15 +10,7 @@
       "confirm_message": "This will download an Chiaki Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de Chiaki, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
     },
     {
-      "name": "Tico 0.7.2",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/updater/extras/Tico-install.nro",
-      "reboot_required": false,
-      "dest": "/switch/Tico_install.nro",
-      "confirm_message": "This will download an Tico (Emulator Frontend) Installer, you need to run it from HBMenu in order to install the app \n\nEsto descargará un Instalador de Tico (Emulator Frontend), necesitarás ejecutarlo desde HBMenu para instalar la app\n\n¿Continue? -¿Continuar?"
-    },
-    {
-      "name": "Ticobro (Repos Included)",
+      "name": "APP: Ticobro (Repos Included)",
       "type": "direct",
       "url": "https://vampitech.net/switch/updater/extras/ticobro.zip",
       "reboot_required": false,
@@ -82,7 +18,63 @@
       "confirm_message": "This will download an Ticobro\n\nEsto descargará Ticobro\n\n¿Continue? -¿Continuar?"
     },
     {
-      "name": "Flycast+ (Dreamcast Emulator)",
+      "name": "FIX: Warmboot Fix SysMMC 22.0.0 - emuMMC 21.x.x ",
+      "type": "direct",
+      "url": "https://vampitech.net/switch/updater/extras/fix_warmboot22.zip",
+      "reboot_required": true,
+      "dest": "/",
+      "confirm_message": "This will apply a FIX for avoid the 'Failed to match warmboot with fuses! warning an make sleep work with SysMMC 22.0.0 and EmuMMC on Lower FW\n\nEsto aplicará un parche para evitar el aviso 'Failed to match warmboot with fuses' y hacer funcionar el modo reposo en SysNAND 22.0.0 y EmuNAND en FW bajos\n\n¿Continue/Continuar?"
+    },
+    {
+      "name": "PORT: Super Mario Bros Remastered",
+      "type": "direct",
+      "url": "https://vampitech.net/switch/updater/extras/smbr-installer.nro",
+      "reboot_required": false,
+      "dest": "/switch/smbr-installer.nro",
+      "confirm_message": "This will download Super Mario Bros Remastered Installer, you need to run it from HBMenu in order to install the app \n\nEsto descargará un Instalador de Super Mario Bros Remastered, necesitarás ejecutarlo desde HBMenu para instalar la app\n\n¿Continue? -¿Continuar?"
+    },
+    {
+      "name": "PORT: Super Mario World Remastered",
+      "type": "direct",
+      "url": "https://vampitech.net/switch/updater/extras/smwr-installer.nro",
+      "reboot_required": false,
+      "dest": "/switch/smwr-installer.nro",
+      "confirm_message": "This will download Super Mario World Remastered Installer, you need to run it from HBMenu in order to install the app \n\nEsto descargará un Instalador de Super Mario World Remastered, necesitarás ejecutarlo desde HBMenu para instalar la app\n\n¿Continue? -¿Continuar?"
+    },
+    {
+      "name": "EMU: Tico",
+      "type": "direct",
+      "url": "https://github.com/ticohq/tico/releases/download/0.7.8/tico.nro",
+      "reboot_required": false,
+      "dest": "/switch/tico.nro",
+      "confirm_message": "This will download an Tico (Emulator Frontend) Installer, you need to run it from HBMenu in order to install the app \n\nEsto descargará un Instalador de Tico (Emulator Frontend), necesitarás ejecutarlo desde HBMenu para instalar la app\n\n¿Continue? -¿Continuar?"
+    },
+    {
+      "name": "EMU: Retroarch (21.0.0+)",
+      "type": "direct",
+      "url": "https://vampitech.net/switch/toolkit/assets/RetroArch.zip",
+      "reboot_required": false,
+      "dest": "/",
+      "confirm_message": "This will download an Retroarch Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de Retroarch, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
+    },
+    {
+      "name": "EMU: PPSSPP (21.0.0+)",
+      "type": "direct",
+      "url": "https://vampitech.net/switch/updater/extras/PPSSPP_install.nro",
+      "reboot_required": false,
+      "dest": "/switch/PPSSPP_install.nro",
+      "confirm_message": "This will download an PPSSPP Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de PPSSPP, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
+    },
+    {
+      "name": "EMU: DuckStation (21.0.0+)",
+      "type": "direct",
+      "url": "https://vampitech.net/switch/updater/extras/Duckstation_install.nro",
+      "reboot_required": false,
+      "dest": "/switch/Duckstation_install.nro",
+      "confirm_message": "This will download an Duckstation Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de Duckstation, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
+    },  
+    {
+      "name": "EMU: Flycast+ (Dreamcast Emulator)",
       "type": "direct",
       "url": "https://vampitech.net/switch/updater/extras/Flycastplus-installer.nro",
       "reboot_required": false,
