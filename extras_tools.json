@@ -2,6 +2,14 @@
   "_k": "vt-extras-2025",
   "tools": [
     {
+      "name": "APP: Pipensx",
+      "type": "direct",
+      "url": "https://vampitech.net/switch/updater/extras/Pipensx-installer.nro",
+      "reboot_required": false,
+      "dest": "/switch/pipensx-installer.nro",
+      "confirm_message": "This will download an Pipensx Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de Pipensx, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
+    },
+    {
       "name": "APP: Chiaki (21.0.0+)",
       "type": "direct",
       "url": "https://vampitech.net/switch/updater/extras/chiaki-install.nro",
