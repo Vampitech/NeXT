@@ -18,14 +18,6 @@
       "confirm_message": "This will download an Chiaki Installer, you need to run it from HBMenu in order to install the app and their Main Menu forwarder\n\nEsto descargará un Instalador de Chiaki, necesitarás ejecutarlo desde HBMenu para instalar la app y su Forwarder\n\n¿Continue? -¿Continuar?"
     },
     {
-      "name": "APP: Ticobro (Repos Included)",
-      "type": "direct",
-      "url": "https://vampitech.net/switch/updater/extras/ticobro.zip",
-      "reboot_required": false,
-      "dest": "/",
-      "confirm_message": "This will download an Ticobro\n\nEsto descargará Ticobro\n\n¿Continue? -¿Continuar?"
-    },
-    {
       "name": "FIX: Warmboot Fix SysMMC 22.0.0 - emuMMC 21.x.x ",
       "type": "direct",
       "url": "https://vampitech.net/switch/updater/extras/fix_warmboot22.zip",
@@ -48,14 +40,6 @@
       "reboot_required": false,
       "dest": "/switch/smwr-installer.nro",
       "confirm_message": "This will download Super Mario World Remastered Installer, you need to run it from HBMenu in order to install the app \n\nEsto descargará un Instalador de Super Mario World Remastered, necesitarás ejecutarlo desde HBMenu para instalar la app\n\n¿Continue? -¿Continuar?"
-    },
-    {
-      "name": "EMU: Tico",
-      "type": "direct",
-      "url": "https://github.com/ticohq/tico/releases/download/0.7.8/tico.nro",
-      "reboot_required": false,
-      "dest": "/switch/tico.nro",
-      "confirm_message": "This will download an Tico (Emulator Frontend) Installer, you need to run it from HBMenu in order to install the app \n\nEsto descargará un Instalador de Tico (Emulator Frontend), necesitarás ejecutarlo desde HBMenu para instalar la app\n\n¿Continue? -¿Continuar?"
     },
     {
       "name": "EMU: Retroarch (21.0.0+)",
