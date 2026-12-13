@@ -10,11 +10,11 @@
          
      },
      "firmwares": {
+          "23.6.0":"https://github.com/THZoria/NX_Firmware/releases/download/23.6.0/Firmware.23.6.0.zip",
           "23.5.0":"https://github.com/THZoria/NX_Firmware/releases/download/23.5.0/Firmware.23.5.0.zip",
           "23.0.1":"https://github.com/THZoria/NX_Firmware/releases/download/23.0.1/Firmware.23.0.1.zip",
           "22.5.0":"https://github.com/THZoria/NX_Firmware/releases/download/22.5.0/Firmware.22.5.0.zip",
-          "22.1.0":"https://github.com/THZoria/NX_Firmware/releases/download/22.1.0/Firmware.22.1.0.zip",
-          "22.0.0":"https://github.com/THZoria/NX_Firmware/releases/download/22.0.0/Firmware.22.0.0.zip"
+          "22.1.0":"https://github.com/THZoria/NX_Firmware/releases/download/22.1.0/Firmware.22.1.0.zip"
  
           
      }
